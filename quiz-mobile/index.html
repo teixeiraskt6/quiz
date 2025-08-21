@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Descubra o Método</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="story-header">
+            <div class="story-progress-container">
+                <div class="story-progress-bar active" id="story-progress-1"></div>
+                <div class="story-progress-bar" id="story-progress-2"></div>
+                <div class="story-progress-bar" id="story-progress-3"></div>
+                <div class="story-progress-bar" id="story-progress-4"></div>
+            </div>
+            <div class="profile-info">
+                <img src="profile.png" alt="Profile Picture" class="profile-pic">
+<span class="profile-name">legendaslucrativas</span>
+                <span class="post-time" id="post-time-1"></span>
+            </div>
+        </div>
+
+        <!-- Pergunta 1 -->
+        <div class="question-slide active" id="question1">
+            <div class="question-content">
+                <div class="question-header">
+                    <div class="question-text">
+                        <h2>Se você ainda não fez seu primeiro dólar online... com certeza você está no caminho errado.</h2>
+                        <p>Qual sua situação hoje?</p>
+                    </div>
+                    
+                    <div class="answers">
+                        <button class="answer-btn" data-next="question2">
+                            <span class="emoji">💀</span>
+                            <span class="text">Estou totalmente perdido, só gastei tempo e dinheiro.</span>
+                        </button>
+                        <button class="answer-btn" data-next="question2">
+                            <span class="emoji">🔥</span>
+                            <span class="text">Já fiz uns trocados, mas quero um resultado de verdade.</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pergunta 2 -->
+        <div class="question-slide" id="question2">
+            <div class="question-content">
+                <div class="question-header">
+                    <div class="question-text">
+                        <h2>Se você marcou uma das opções acima... PARABÉNS!</h2>
+                        <p>Você acabou de descobrir que o método que te ensinaram está QUEBRADO. Qual foi o principal erro que te venderam?</p>
+                    </div>
+                    
+                    <div class="answers">
+                        <button class="answer-btn" data-next="question3">
+                            <span class="emoji">🧠</span>
+                            <span class="text">Que eu precisava ser um \'expert\' ou ter uma ideia genial.</span>
+                        </button>
+                        <button class="answer-btn" data-next="question3">
+                            <span class="emoji">🎭</span>
+                            <span class="text">Que eu precisava mostrar meu rosto e virar \'influencer\'.</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pergunta 3 -->
+        <div class="question-slide" id="question3">
+            <div class="question-content">
+                <div class="question-header">
+                    <div class="question-text">
+                        <h2>Ok. Mas e se existisse um método para lucrar em dólar...</h2>
+                        <p>usando um mercado onde muitos brasileiros ignoram, sem precisar criar conteúdo?</p>
+                    </div>
+                    
+                    <div class="answers">
+                        <button class="answer-btn" data-next="question4">
+                            <span class="emoji">💡</span>
+                            <span class="text">Isso parece o caminho mais inteligente.</span>
+                        </button>
+                        <button class="answer-btn" data-next="question4">
+                            <span class="emoji">✖️</span>
+                            <span class="text">Continuo achando que o caminho tradicional é mais seguro.</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pergunta 4 - Tela Final -->
+        <div class="question-slide final-slide" id="question4">
+            <div class="question-content">
+                <div class="question-header">
+                    <div class="question-text final-text">
+                        <h2>Essa é a sua chance de acessar um método que realmente funciona.</h2>
+                        <p>A decisão é sua.</p>
+                    </div>
+                    
+                    <div class="answers final-answer">
+                        <button class="answer-btn final-btn">
+                            <span class="emoji">🔥</span>
+                            <span class="text">SIM, QUERO VER O MÉTODO AGORA!</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
